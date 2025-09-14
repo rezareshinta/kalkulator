@@ -22,7 +22,13 @@
 			break;
 			case 'bagi':
 				$hasil = $bil1/$bil2;
-			break;			
+			break;
+            case 'modulus';
+            $hasil = $bil1%$bil2;
+            break;
+            case 'pangkat';
+            $hasil = $bil1**$bil2;
+            break;
 		}
 	}
 	?>
@@ -36,6 +42,8 @@
 				<option value="kurang">-</option>
 				<option value="kali">x</option>
 				<option value="bagi">/</option>
+                <option value="modulus">%</option>
+                <option value="pangkat">**</option>
 			</select>
 			<input type="submit" name="hitung" value="Hitung" class="tombol">											
 		</form>
